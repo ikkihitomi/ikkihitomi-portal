@@ -1,7 +1,7 @@
 // ==========================================
 // 一箕地区ポータル
 // WordPress 町内会紹介表示
-// Version 1.22.2
+// Version 1.22.3
 // ==========================================
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const rows =
             wrapper.querySelectorAll(
-                ".neighborhood-basic-info tr"
+                ".neighborhood-basic-info tr, .basic-table tr"
             );
 
         rows.forEach((row) => {
